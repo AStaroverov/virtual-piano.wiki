@@ -1,4 +1,5 @@
 * Recorder for piano - WIP
+* favicon
 * Banner "WIP + Issue Link"
 * Login + save records to cloud
 * Share records
